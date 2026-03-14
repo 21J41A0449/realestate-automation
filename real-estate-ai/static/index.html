@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real Estate AI — Nano Banana Premium Edition</title>
+    <meta name="description"
+        content="AI-powered real estate analysis, compliance checking, and investor proposal generation.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+    <!-- Advanced Animated Ambient Background -->
+    <div class="ambient-background">
+        <div class="bg-grid-overlay"></div>
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <!-- Header Glassmorphism -->
+    <header class="header">
+        <div class="header-inner">
+            <div class="logo">
+                <div class="logo-icon">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                        <polyline points="2 17 12 22 22 17"></polyline>
+                        <polyline points="2 12 12 17 22 12"></polyline>
+                    </svg>
+                </div>
+                <span class="logo-text">AERIS <span class="logo-ai">AI</span></span>
+            </div>
+            <div class="header-status" id="headerStatus">
+                <span class="status-dot"></span>
+                <span>Initializing Nexus...</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Application Container -->
+    <main class="main">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-badge">DeepMind Nano Banana Model</div>
+            <h1 class="hero-title">Next-Gen Property<br><span class="gradient-text">Intelligence Engine</span></h1>
+            <p class="hero-subtitle">Harness the power of AI to instantly analyze zoning laws, extract document
+                insights, and synthesize multi-million dollar investor proposals.</p>
+        </section>
+
+        <!-- Dynamic Navigation Tabs -->
+        <nav class="tabs" id="tabNav">
+            <button class="tab active" data-tab="research">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <circle cx="11" cy="11" r="8" />
+                    <path d="m21 21-4.35-4.35" />
+                </svg>
+                Discovery
+            </button>
+            <button class="tab" data-tab="documents">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                    <polyline points="14 2 14 8 20 8" />
+                </svg>
+                Extraction
+            </button>
+            <button class="tab" data-tab="compliance">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                </svg>
+                Compliance Validation
+            </button>
+            <button class="tab" data-tab="pipeline">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+                </svg>
+                Smart Pipeline
+            </button>
+        </nav>
+
+        <!-- Core UI Panels -->
+        <div class="panels">
+
+            <!-- Deep Research Panel -->
+            <div class="panel active" id="panel-research">
+                <div class="panel-header">
+                    <h2>Discovery Engine</h2>
+                    <p>Enter a target property address to pull localized market, zoning, ownership, and value
+                        estimations directly into the intelligence graph.</p>
+                </div>
+                <div class="form-card">
+                    <form class="form" id="researchForm">
+                        <div class="input-group">
+                            <label for="researchAddress">Target Coordinates (Address)</label>
+                            <div class="input-wrapper">
+                                <input type="text" id="researchAddress"
+                                    placeholder="e.g., 123 Main Street, Austin, TX 78701" required>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-primary" id="researchBtn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2.5">
+                                <circle cx="11" cy="11" r="8" />
+                                <path d="m21 21-4.35-4.35" />
+                            </svg>
+                            Execute Discovery Scan
+                        </button>
+                    </form>
+                </div>
+                <div class="results" id="researchResults"></div>
+            </div>
+
+            <!-- Context Extraction Panel -->
+            <div class="panel" id="panel-documents">
+                <div class="panel-header">
+                    <h2>Context Extraction</h2>
+                    <p>Feed complex regulatory or financial PDFs into the neural net. We extract key terms, summaries,
+                        and structured operational data.</p>
+                </div>
+                <div class="form-card">
+                    <form class="form" id="documentForm">
+                        <div class="upload-zone" id="uploadZone">
+                            <div class="upload-icon">
+                                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2">
+                                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                                    <polyline points="17 8 12 3 7 8" />
+                                    <line x1="12" y1="3" x2="12" y2="15" />
+                                </svg>
+                            </div>
+                            <p class="upload-text">Drag & drop legal/zoning PDFs here, or <span
+                                    class="upload-link">browse</span></p>
+                            <p class="upload-hint">Encrypted transfer. Supports files up to 10MB.</p>
+                            <input type="file" id="fileInput" accept=".pdf" hidden>
+                        </div>
+                        <div class="file-info" id="fileInfo" style="display:none">
+                            <span class="file-name" id="fileName"></span>
+                            <button type="button" class="file-remove" id="fileRemove">&times;</button>
+                        </div>
+                        <button type="submit" class="btn btn-primary" id="uploadBtn" disabled
+                            style="margin-top: 24px; width: 100%;">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2.5">
+                                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+                            </svg>
+                            Process Document
+                        </button>
+                    </form>
+                </div>
+                <div class="results" id="documentResults"></div>
+            </div>
+
+            <!-- Compliance Validation Panel -->
+            <div class="panel" id="panel-compliance">
+                <div class="panel-header">
+                    <h2>Compliance Validation</h2>
+                    <p>Cross-reference your architectural or business plans against local zoning restrictions embedded
+                        in the vector space.</p>
+                </div>
+                <div class="form-card">
+                    <form class="form" id="complianceForm">
+                        <div class="input-group">
+                            <label for="complianceAddress">Property Address</label>
+                            <div class="input-wrapper">
+                                <input type="text" id="complianceAddress"
+                                    placeholder="e.g., 456 Oak Avenue, Dallas, TX 75201" required>
+                            </div>
+                        </div>
+                        <div class="input-group">
+                            <label for="compliancePlan">Vector Plan Description</label>
+                            <div class="input-wrapper">
+                                <textarea id="compliancePlan"
+                                    placeholder="Describe your development blueprint, e.g., 'Build a 3-story mixed-use building with retail on ground floor and 12 residential units above...'"
+                                    required></textarea>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-primary" id="complianceBtn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2.5">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                            </svg>
+                            Run Validation Matrix
+                        </button>
+                    </form>
+                </div>
+                <div class="results" id="complianceResults"></div>
+            </div>
+
+            <!-- Smart Pipeline Panel -->
+            <div class="panel" id="panel-pipeline">
+                <div class="panel-header">
+                    <h2>Smart Intelligence Pipeline</h2>
+                    <p>Engage the full LangGraph swarm. Agents will discover data, check compliance, determine permits,
+                        and draft the final investor synthesis.</p>
+                </div>
+
+                <div class="form-card">
+                    <form class="form" id="pipelineForm">
+                        <div class="input-group">
+                            <label for="pipelineAddress">Target Coordinates</label>
+                            <div class="input-wrapper">
+                                <input type="text" id="pipelineAddress"
+                                    placeholder="e.g., 789 Elm Blvd, Houston, TX 77002" required>
+                            </div>
+                        </div>
+                        <div class="input-group">
+                            <label for="pipelinePlan">Strategic Plan</label>
+                            <div class="input-wrapper">
+                                <textarea id="pipelinePlan"
+                                    placeholder="Outline your comprehensive investment strategy..." required></textarea>
+                            </div>
+                        </div>
+
+                        <!-- Pipeline Progress Chart -->
+                        <div class="pipeline-steps" id="pipelineSteps" style="display:none; margin-top:10px;">
+                            <div class="step" data-step="research">
+                                <div class="step-icon">1</div>
+                                <div class="step-desc">Discovery</div>
+                            </div>
+                            <div class="step" data-step="document">
+                                <div class="step-icon">2</div>
+                                <div class="step-desc">Context</div>
+                            </div>
+                            <div class="step" data-step="compliance">
+                                <div class="step-icon">3</div>
+                                <div class="step-desc">Validation</div>
+                            </div>
+                            <div class="step" data-step="permit">
+                                <div class="step-icon">4</div>
+                                <div class="step-desc">Permits</div>
+                            </div>
+                            <div class="step" data-step="proposal">
+                                <div class="step-icon">5</div>
+                                <div class="step-desc">Synthesis</div>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-pipeline" id="pipelineBtn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2.5">
+                                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+                            </svg>
+                            Engage Swarm Intelligence
+                        </button>
+                    </form>
+                </div>
+                <div class="results" id="pipelineResults"></div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>AERIS AI Intelligence System &mdash; Propelled by Google DeepMind Gemini Flash &amp; LangGraph</p>
+    </footer>
+
+    <script src="/static/app.js"></script>
+</body>
+
+</html>
